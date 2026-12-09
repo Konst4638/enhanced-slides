@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Der Eiffelturm",
+    "title": "The Eiffel Tower",
     "author": "enhanced-slides example",
-    "language": "de"
+    "language": "en"
   },
   "theme": {
     "header": "center",
@@ -16,92 +16,92 @@
       "pattern": "cover",
       "intro": "blank",
       "icon": "tower-control",
-      "title": "Der Eiffelturm",
-      "subtitle": "Vom Provisorium zum Wahrzeichen",
-      "notes": "Begrüßung. Thema vorstellen."
+      "title": "The Eiffel Tower",
+      "subtitle": "From temporary structure to landmark",
+      "notes": "Welcome. Introduce the topic."
     },
     {
       "pattern": "outline",
-      "title": "Gliederung",
+      "title": "Outline",
       "icon": "clipboard-list",
       "items": [
         {
-          "text": "Geschichte",
+          "text": "History",
           "icon": "landmark"
         },
         {
-          "text": "Fakten",
+          "text": "Facts",
           "icon": "info"
         },
         {
-          "text": "Damals und heute",
+          "text": "Then and now",
           "icon": "scale"
         }
       ]
     },
     {
       "pattern": "section",
-      "title": "Geschichte",
+      "title": "History",
       "icon": "landmark",
-      "presenter": "Von Anna"
+      "presenter": "By Anna"
     },
     {
       "pattern": "timeline",
       "items": [
         {
           "date": "1884",
-          "text": "Erste Entwürfe",
+          "text": "First designs",
           "icon": "pencil-ruler",
-          "notes": "Koechlin und Nouguier zeichnen den ersten Entwurf."
+          "notes": "Koechlin and Nouguier draw the first design."
         },
         {
           "date": "1887",
-          "text": "Baubeginn",
+          "text": "Construction begins",
           "icon": "hammer"
         },
         {
           "date": "1889",
-          "text": "Eröffnung zur Weltausstellung",
+          "text": "Opens for the World's Fair",
           "icon": "party-popper"
         },
         {
           "date": "1909",
-          "text": "Abriss abgewendet",
+          "text": "Demolition avoided",
           "icon": "radio-tower",
-          "notes": "Der Turm wird als Funkmast unverzichtbar."
+          "notes": "The tower becomes essential as a radio mast."
         },
         {
-          "date": "Heute",
-          "text": "Rund 6 Mio. Besucher pro Jahr",
+          "date": "Today",
+          "text": "About 6 million visitors a year",
           "icon": "users"
         }
       ]
     },
     {
       "pattern": "section",
-      "title": "Fakten",
+      "title": "Facts",
       "icon": "info"
     },
     {
       "pattern": "collect",
-      "title": "Besonderheiten",
+      "title": "Highlights",
       "items": [
         {
           "icon": "ruler",
-          "label": "330 Meter hoch",
-          "notes": "Mit Antennen."
+          "label": "330 metres tall",
+          "notes": "Including antennas."
         },
         {
           "icon": "weight",
-          "label": "10.100 Tonnen schwer"
+          "label": "Weighs 10,100 tonnes"
         },
         {
           "icon": "paint-roller",
-          "label": "Alle 7 Jahre neu gestrichen"
+          "label": "Repainted every 7 years"
         },
         {
           "icon": "lightbulb",
-          "label": "20.000 Glühbirnen"
+          "label": "20,000 light bulbs"
         }
       ]
     },
@@ -109,70 +109,70 @@
       "pattern": "statement",
       "anchor": {
         "icon": "thermometer-sun",
-        "label": "Hitze"
+        "label": "Heat"
       },
       "items": [
         {
-          "text": "Im Sommer wächst der Turm",
-          "note": "bis zu 15 cm durch Wärmeausdehnung"
+          "text": "The tower grows in summer",
+          "note": "up to 15 cm through thermal expansion"
         },
         {
-          "text": "Die Spitze neigt sich von der Sonne weg"
+          "text": "The top leans away from the sun"
         }
       ]
     },
     {
       "pattern": "section",
-      "title": "Damals und heute",
+      "title": "Then and now",
       "icon": "scale"
     },
     {
       "pattern": "compare",
       "left": "1889:",
-      "right": "Heute:",
+      "right": "Today:",
       "rows": [
         [
-          "Höchstes Bauwerk der Welt",
-          "Nicht mehr unter den Top 100"
+          "Tallest structure in the world",
+          "No longer in the top 100"
         ],
         [
-          "Von Künstlern als hässlich verspottet",
-          "Symbol von Paris"
+          "Mocked as ugly by artists",
+          "Symbol of Paris"
         ],
         [
-          "Nur für 20 Jahre geplant",
-          "Seit über 135 Jahren in Betrieb"
+          "Planned for only 20 years",
+          "In use for over 135 years"
         ]
       ]
     },
     {
       "pattern": "boxes",
-      "title": "Kritik beim Bau",
+      "title": "Criticism during construction",
       "cols": 3,
       "items": [
-        "Zu teuer",
-        "Zu hässlich",
-        "Gefahr für Anwohner",
-        "Störung des Stadtbilds",
-        "Technisch unmöglich"
+        "Too expensive",
+        "Too ugly",
+        "Danger to residents",
+        "Spoils the cityscape",
+        "Technically impossible"
       ]
     },
     {
       "pattern": "sources",
-      "title": "Quellen",
+      "title": "Sources",
       "icon": "book-open",
       "groups": [
         {
-          "heading": "Informationen:",
+          "heading": "Information:",
           "entries": [
-            "Beispielquelle A (Zugriff: 08.12.2026)",
-            "Beispielquelle B (Zugriff: 08.12.2026)"
+            "Example source A (accessed 2026-12-08)",
+            "Example source B (accessed 2026-12-08)"
           ]
         },
         {
           "heading": "Icons:",
           "entries": [
-            "Lucide Icons, lucide.dev (ISC-Lizenz)"
+            "Lucide Icons, lucide.dev (ISC License)"
           ]
         }
       ]

@@ -23,7 +23,7 @@ def swatch(t, title, out):
     hl, soft, tx = "#" + t["highlight"], "#" + t["icon"], "#" + t["text"]
     d.ellipse((W / 2 - 55, 150, W / 2 + 55, 260), outline=hl, width=7)
     d.text((W / 2, 330), title, font=font(64), fill=tx, anchor="mm")
-    d.text((W / 2, 405), "Untertitel in der Nebenfarbe", font=font(26), fill="#" + t["muted"], anchor="mm")
+    d.text((W / 2, 405), "Subtitle in the muted colour", font=font(26), fill="#" + t["muted"], anchor="mm")
     d.line((180, 560, W - 180, 560), fill=soft, width=4)
     for k, x in enumerate((330, 640, 950)):
         d.line((x, 535, x, 585), fill=soft, width=4)

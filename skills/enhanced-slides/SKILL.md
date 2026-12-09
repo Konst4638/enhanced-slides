@@ -100,7 +100,7 @@ people connect with it, which real things the audience should see.
 
 ### 5. Write the storyboard
 Save it next to where the user wants the deck (e.g. `thema.json`), with any images in a
-subfolder. Start from `examples/eiffelturm.json` in the plugin root as a template.
+subfolder. Start from `examples/eiffel-tower.json` in the plugin root as a template.
 
 ### 6. Build and lint
 ```bash

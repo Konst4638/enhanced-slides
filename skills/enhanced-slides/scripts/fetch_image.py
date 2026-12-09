@@ -31,7 +31,7 @@ def load(src):
 def main():
     ap = argparse.ArgumentParser(description="Download or copy an image into the deck folder, cleaned and resized")
     ap.add_argument("source", help="https URL (e.g. the download line of find_image.py) or a local file")
-    ap.add_argument("-o", "--out", required=True, help="target file, e.g. img/eiffelturm.jpg")
+    ap.add_argument("-o", "--out", required=True, help="target file, e.g. img/eiffel-tower.jpg")
     ap.add_argument("--credit", default="", help="source line for the sources slide: author, licence, page URL")
     ap.add_argument("--max", type=int, default=1920, help="longest side in pixels")
     a = ap.parse_args()

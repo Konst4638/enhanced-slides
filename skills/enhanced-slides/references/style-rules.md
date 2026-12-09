@@ -96,7 +96,7 @@ consistent style. Follow them unless the user overrides a rule explicitly.
 - Fewer than ~25 words on screen per slide; the full spoken text goes into the
   **speaker notes** of each slide (1 to 4 sentences).
 - Consequences or explanations are shown as an **arrow note**: a short white arrow
-  followed by text ("→ Scharfstellen der Objekte"). This is the house replacement for a
+  followed by text ("→ brings objects into focus"). This is the house replacement for a
   sub-bullet.
 - Date + short caption is the pattern for history; number + unit for facts.
 

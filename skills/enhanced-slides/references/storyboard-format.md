@@ -81,7 +81,7 @@ All keys:
 ### cover
 ```json
 { "pattern": "cover", "intro": "blank", "image": "img/photo.jpg", "icon": "crown",
-  "title": "Die Französische\nRevolution", "subtitle": "…", "byline": "Von Anna und Ben" }
+  "title": "The French\nRevolution", "subtitle": "…", "byline": "By Anna and Ben" }
 ```
 `intro: "blank"` adds an empty slide first so the title rises in from below. `image` adds a
 full-bleed photo slide before the title. `\n` breaks a long title.
@@ -130,7 +130,7 @@ from the matching card. Following content patterns use this title as their heade
 ### timeline
 ```json
 { "pattern": "timeline", "title": "optional subsection", "per_row": 5,
-  "items": [ { "date": "1923", "text": "Stadion eröffnet", "icon": "flag", "notes": "…" } ] }
+  "items": [ { "date": "1923", "text": "Stadium opens", "icon": "flag", "notes": "…" } ] }
 ```
 Axis arrow appears, then one event per click, alternating above/below the axis
 (text on one side, icon on the other). More than `per_row` events start a fresh axis.
@@ -138,8 +138,8 @@ Keep `text` to ~5 words.
 
 ### collect (spotlight and collect)
 ```json
-{ "pattern": "collect", "title": "Nachteile", "icon": "trending-down", "show_labels": false,
-  "items": [ { "icon": "scale", "label": "Ungleiche Steuern", "note": "optional arrow note",
+{ "pattern": "collect", "title": "Drawbacks", "icon": "trending-down", "show_labels": false,
+  "items": [ { "icon": "scale", "label": "Unequal taxes", "note": "optional arrow note",
                "image": "optional.png", "notes": "…" } ] }
 ```
 The signature pattern. Per item: the icon appears big in the centre with its label
@@ -150,9 +150,9 @@ for a shorter row label).
 
 ### compare
 ```json
-{ "pattern": "compare", "left": "Vor der Abschaffung:", "right": "Nach der Abschaffung:",
+{ "pattern": "compare", "left": "Before abolition:", "right": "After abolition:",
   "order": "alternate",
-  "rows": [ ["Jede Region hatte eigene Zölle", "Freier Warenverkehr"], ["…", "…"] ] }
+  "rows": [ ["Every region had its own tolls", "Free movement of goods"], ["…", "…"] ] }
 ```
 Full-screen two-column grid. First the empty grid, then one cell per click (left, right,
 left, right… or `"order": "columns"`). 2 to 6 rows, ≤ 8 words per cell. For speaker notes
@@ -161,8 +161,8 @@ per cell give rows as objects:
 
 ### boxes
 ```json
-{ "pattern": "boxes", "title": "Historischer Hintergrund", "cols": 3,
-  "items": ["Revolution beginnt 1789", { "text": "Ziel: Freiheit", "icon": "flag" }],
+{ "pattern": "boxes", "title": "Historical background", "cols": 3,
+  "items": ["Revolution begins in 1789", { "text": "Goal: freedom", "icon": "flag" }],
   "image": "img/painting.jpg", "image_focus": true }
 ```
 Outlined fact boxes appear one by one in a grid. With `image` the picture appears next to
@@ -172,8 +172,8 @@ the boxes at the end; `image_focus` then enlarges it on its own slide.
 ```json
 { "pattern": "statement", "title": "optional header",
   "anchor": { "image": "img/coin.png", "label": "Livre tournois" },
-  "items": [ { "text": "Eingeführt im 13. Jahrhundert" },
-             { "text": "Er hatte viele Nachteile", "note": "→ wird erklärt" } ] }
+  "items": [ { "text": "Introduced in the 13th century" },
+             { "text": "It had many drawbacks", "note": "→ explained next" } ] }
 ```
 Narration with a persistent anchor: the anchor (image or `icon`) appears big with an arrow
 label, moves to the top left, then one centred sentence per click. `note` adds an arrow
