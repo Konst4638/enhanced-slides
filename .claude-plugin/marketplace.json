@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "enhanced-slides",
+  "owner": {
+    "name": "konst4638"
+  },
+  "metadata": {
+    "description": "Enhanced Slides: PowerPoint presentations that build up click by click"
+  },
+  "plugins": [
+    {
+      "name": "enhanced-slides",
+      "source": "./",
+      "description": "Create PowerPoint decks in the Enhanced Slides style: dark canvas in topic colours, white Arial Black, line icons, Morph on every slide.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["powerpoint", "pptx", "presentation", "morph"],
+      "category": "productivity"
+    }
+  ]
+}

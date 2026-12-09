@@ -1,0 +1,12 @@
+{
+  "name": "enhanced-slides",
+  "version": "0.1.0",
+  "description": "Create PowerPoint decks in the Enhanced Slides style: dark canvas in topic colours, white Arial Black, line icons, free photos where they help, and a Morph transition on every slide so each click adds exactly one element.",
+  "author": {
+    "name": "konst4638"
+  },
+  "homepage": "https://github.com/konst4638/enhanced-slides",
+  "repository": "https://github.com/konst4638/enhanced-slides",
+  "license": "MIT",
+  "keywords": ["powerpoint", "pptx", "presentation", "morph", "slides", "präsentation"]
+}

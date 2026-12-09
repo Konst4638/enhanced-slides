@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "title": "Der Eiffelturm",
+    "author": "enhanced-slides example",
+    "language": "de"
+  },
+  "theme": {
+    "header": "center",
+    "palette": {
+      "base": "1C2433",
+      "accent": "E8B04A"
+    }
+  },
+  "slides": [
+    {
+      "pattern": "cover",
+      "intro": "blank",
+      "icon": "tower-control",
+      "title": "Der Eiffelturm",
+      "subtitle": "Vom Provisorium zum Wahrzeichen",
+      "notes": "Begrüßung. Thema vorstellen."
+    },
+    {
+      "pattern": "outline",
+      "title": "Gliederung",
+      "icon": "clipboard-list",
+      "items": [
+        {
+          "text": "Geschichte",
+          "icon": "landmark"
+        },
+        {
+          "text": "Fakten",
+          "icon": "info"
+        },
+        {
+          "text": "Damals und heute",
+          "icon": "scale"
+        }
+      ]
+    },
+    {
+      "pattern": "section",
+      "title": "Geschichte",
+      "icon": "landmark",
+      "presenter": "Von Anna"
+    },
+    {
+      "pattern": "timeline",
+      "items": [
+        {
+          "date": "1884",
+          "text": "Erste Entwürfe",
+          "icon": "pencil-ruler",
+          "notes": "Koechlin und Nouguier zeichnen den ersten Entwurf."
+        },
+        {
+          "date": "1887",
+          "text": "Baubeginn",
+          "icon": "hammer"
+        },
+        {
+          "date": "1889",
+          "text": "Eröffnung zur Weltausstellung",
+          "icon": "party-popper"
+        },
+        {
+          "date": "1909",
+          "text": "Abriss abgewendet",
+          "icon": "radio-tower",
+          "notes": "Der Turm wird als Funkmast unverzichtbar."
+        },
+        {
+          "date": "Heute",
+          "text": "Rund 6 Mio. Besucher pro Jahr",
+          "icon": "users"
+        }
+      ]
+    },
+    {
+      "pattern": "section",
+      "title": "Fakten",
+      "icon": "info"
+    },
+    {
+      "pattern": "collect",
+      "title": "Besonderheiten",
+      "items": [
+        {
+          "icon": "ruler",
+          "label": "330 Meter hoch",
+          "notes": "Mit Antennen."
+        },
+        {
+          "icon": "weight",
+          "label": "10.100 Tonnen schwer"
+        },
+        {
+          "icon": "paint-roller",
+          "label": "Alle 7 Jahre neu gestrichen"
+        },
+        {
+          "icon": "lightbulb",
+          "label": "20.000 Glühbirnen"
+        }
+      ]
+    },
+    {
+      "pattern": "statement",
+      "anchor": {
+        "icon": "thermometer-sun",
+        "label": "Hitze"
+      },
+      "items": [
+        {
+          "text": "Im Sommer wächst der Turm",
+          "note": "bis zu 15 cm durch Wärmeausdehnung"
+        },
+        {
+          "text": "Die Spitze neigt sich von der Sonne weg"
+        }
+      ]
+    },
+    {
+      "pattern": "section",
+      "title": "Damals und heute",
+      "icon": "scale"
+    },
+    {
+      "pattern": "compare",
+      "left": "1889:",
+      "right": "Heute:",
+      "rows": [
+        [
+          "Höchstes Bauwerk der Welt",
+          "Nicht mehr unter den Top 100"
+        ],
+        [
+          "Von Künstlern als hässlich verspottet",
+          "Symbol von Paris"
+        ],
+        [
+          "Nur für 20 Jahre geplant",
+          "Seit über 135 Jahren in Betrieb"
+        ]
+      ]
+    },
+    {
+      "pattern": "boxes",
+      "title": "Kritik beim Bau",
+      "cols": 3,
+      "items": [
+        "Zu teuer",
+        "Zu hässlich",
+        "Gefahr für Anwohner",
+        "Störung des Stadtbilds",
+        "Technisch unmöglich"
+      ]
+    },
+    {
+      "pattern": "sources",
+      "title": "Quellen",
+      "icon": "book-open",
+      "groups": [
+        {
+          "heading": "Informationen:",
+          "entries": [
+            "Beispielquelle A (Zugriff: 08.12.2026)",
+            "Beispielquelle B (Zugriff: 08.12.2026)"
+          ]
+        },
+        {
+          "heading": "Icons:",
+          "entries": [
+            "Lucide Icons, lucide.dev (ISC-Lizenz)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*_preview/
+*.pptx
+!examples/*.pptx
+.DS_Store
